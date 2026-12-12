@@ -433,9 +433,9 @@ export const papers: ResearchPaper[] = [
     ],
     paperType: 'Working Papers',
     abstract:
-      'We study whether trades made by members of Congress outperform by combining survey-elicited beliefs with a hierarchical Bayesian model of abnormal returns. While prior literature finds little evidence of average outperformance, we show that profitable trading does occur but is infrequent and concentrated during key periods. Survey respondents believe two-thirds of members trade on private information, with expected profits of 36% per informed trade. Our model estimates that the vast majority of traders occasionally make profitable trades, but such trades are quite rare. We find no evidence that conflicted trades are more profitable, contrary to such trades\' media scrutiny. Consistent with proposed policy changes, trades in funds are less likely to be informed than single-stock trades.',
+      'We study the effect of behavioral biases on the public\'s beliefs about congressional stock trading. Using a hierarchical Bayesian model of trade-level abnormal returns, a rational observer would conclude that only 13 (10) of 724 members are credibly profitable (unprofitable). On average, expected net profitability is four basis points per trade. However, survey respondents believe net profitability to be over 7% and half of trades to be skilled. To understand this large discrepancy, we consider multiple behavioral biases related to belief formation. Representativeness and benchmark neglect best reconcile the public\'s beliefs with the data while selective media coverage does not.',
     imageUrl: congressionalStockTradingImg,
-    imageDimensions: { width: 320, height: 240 },
+    imageDimensions: { width: 320, height: 113 },
     links: [
       {
         type: 'external',
