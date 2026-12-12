@@ -455,6 +455,7 @@ export const papers: ResearchPaper[] = [
       },
       {
         venue: 'CMU-Pitt-Penn State Conference',
+        location: 'Pittsburgh, PA',
       },
       {
         venue: 'Midwest Finance Association',
