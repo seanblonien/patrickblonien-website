@@ -34,7 +34,7 @@ Requirements:
     - Venue/status label and date
     - Collapsible abstract (closed by default, smooth height animation)
     - Action links with icons: Paper, Slides, BibTeX, Code, Data, External
-    - Modal buttons for: Presentations, Awards, Media (when data exists)
+    - Modal buttons for: Presentations, Awards, Media, Policy (when data exists)
 - Accessibility:
   - Keyboard focus styles with custom .focus-ring class
   - aria-expanded for collapsible abstracts
@@ -76,11 +76,12 @@ Data & Types:
     - tags?: string[]
     - imageUrl?: StaticImageData (imported from next/image)
     - presentations?: Presentation[]
-      - { venue: string; location: string; date?: string; isPresentedByCoauthor?: true }
+      - { venue: string; location?: string; date?: string; isPresentedByCoauthor?: true }
     - awards?: Award[]
       - { title: string; year?: string }
     - media?: MediaLink[]
-      - { label: string; url: UrlType }
+      - { label: string; url: UrlType; year?: string }
+    - policy?: MediaLink[] (regulatory and policy citations)
     - links?: ResearchLink[]
       - { type: LinkType; label?: string; url: UrlType }
       - LinkType: "paper" | "slides" | "bibtex" | "presentation" | "media" |
@@ -103,7 +104,7 @@ Data & Types:
 
 Interactions:
 - Collapsible abstract with smooth height animation and aria attributes.
-- Modals for Presentations, Awards, and Media (client components).
+- Modals for Presentations, Awards, Media, and Policy (client components).
 - Link icons: use lucide-react; ensure external links open in new tab with
   rel="noopener noreferrer".
 - Modal closes on: backdrop click, X button click, Escape key.
@@ -228,7 +229,7 @@ Implementation Details:
   - Patrick Blonien highlighted (no link).
 - Paper Links:
   - Icon-based links for Paper, Slides, BibTeX, Code, Data, External.
-  - Button-based triggers for Presentations, Awards, Media modals.
+  - Button-based triggers for Presentations, Awards, Media, Policy modals.
   - Only rendered when data exists.
 
 Checklist:
@@ -238,7 +239,7 @@ Checklist:
 - Research page with CMU tartan banner and overlaid title
 - Research list with papers grouped by type (Working Papers, Publications)
 - Paper cards with optional images, collapsible abstracts, links, modal triggers
-- Modals for Presentations, Awards, Media
+- Modals for Presentations, Awards, Media, Policy
 - Fully static (SSG) build with output: 'export'
 - SEO metadata with Metadata API
 - JSON-LD structured data

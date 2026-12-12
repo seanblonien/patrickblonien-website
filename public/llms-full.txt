@@ -4,14 +4,14 @@
 
 ## About
 
-My primary research interests lie in financial market design and the role of information in financial markets. I use dynamic models to evaluate the efficiency of different market structures and trading mechanisms. I am also interested in applying structural models to estimate the information content embedded in trades and recommendations. Prior to joining Carnegie Mellon University, I completed a Ph.D. in Finance at Rice University and hold a bachelor’s degree from Baylor University.
+My primary research interests lie in financial market design and the role of information in financial markets. I use dynamic models to evaluate the efficiency of different market structures and trading mechanisms. I am also interested in applying structural models to estimate the information content embedded in trades and recommendations. Prior to joining Carnegie Mellon University, I completed a Ph.D. in Finance at Rice University and hold a bachelor's degree from Baylor University.
 
 ## Links
 
 - SSRN: https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3595563
 - Google Scholar: https://scholar.google.com/citations?user=wy8eu34AAAAJ&hl=en&oi=ao
 - LinkedIn: https://www.linkedin.com/in/patrick-blonien-52b3b8b0/
-- CV: https://patrickblonien.com/Patrick%20Blonien%20CV%20June%202025.pdf
+- CV: https://patrickblonien.com/Patrick%20Blonien%20CV%20December%202026.pdf
 
 ## Affiliations
 
@@ -37,7 +37,7 @@ Adding a size-discovery trading protocol, where a break in the limit order book 
 **Awards:**
 - The Brattle Group Ph.D. Candidate Award For Outstanding Research, WFA 2023
 - Finance Theory Group Summer School Best Paper Award (ex aequo) 2023
-- Runner-up of the Finance Theory Group (FTG) 2024 Best Paper Award
+- Runner-up for Finance Theory Group Best Paper Award on the Job Market 2024
 
 
 ### The Quality of Advice in Shareholder Voting
@@ -46,7 +46,6 @@ How does the quality and influence of advice relate to voting mistakes?
 
 **Authors:** Patrick Blonien, Alan Crane, Kevin Crotty, David De Angelis
 **Author links:** Alan Crane: https://www.alancrane.com/, Kevin Crotty: https://kevin-crotty.com/, David De Angelis: https://www.de-angelis.com/
-**Tags:** Revise & Resubmit at The Review of Financial Studies
 
 **Abstract:** How does the quality and influence of advice relate to voting mistakes?  Estimates of latent proposal quality imply advisor ISS's recommendations are wrong half the time for shareholder proposals, while management's error rate is only 15%.  The direction of proxy advice and whether it agrees with management conveys information about ISS's precision, so shareholders make fewer mistakes than either proxy advisors or management.  Most mutual funds' votes are more informative than ISS recommendations.  Vanguard's votes are a better benchmark for proposal quality than either ISS or even management recommendations. Our analysis implies limiting ISS's influence would improve voting outcomes.
 
@@ -74,18 +73,36 @@ In a dynamic model of large traders who manage inventory risk, we show that a da
 **Authors:** Patrick Blonien, Alexander Ober
 **Author links:** Alexander Ober: https://www.alexander-ober.com/
 
-**Abstract:** In a dynamic model of large traders who manage inventory risk, we show that a daily market closure coordinates liquidity. Some length of closure is welfare-improving relative to 24/7 trade, as the coordination of liquidity improves allocative efficiency, fully offsetting the costs of the closure. A long closure is optimal for traders in small markets, while traders in large markets would benefit from extending trading hours to near 24/7. A calibration of our model to several large equity exchanges that have proposed extending trading hours suggests that implementing such proposals would benefit traders.
+**Abstract:** In a dynamic model of large traders who manage inventory risk, we show that a daily market closure coordinates liquidity. Traders are marginally more willing to incur price impact at the end of the day in order to limit the expected cost of holding excess inventory overnight. Some length of closure is welfare-improving relative to 24/7 trade, as the benefits of liquidity coordination fully offset the costs of the closure. A long closure is optimal in markets with few traders or infrequent shocks, while traders in large and active markets would benefit from extending trading hours to near 24/7.
 
 **Links:**
 - SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4942934
 
 **Awards:**
-- FMA Annual Meeting Best Paper Award Semifinalist, FMA 2024
+- WRDS-TME Best Paper Prize, The Microstructure Exchange 2026
+- FMA Annual Meeting Best Paper Award Semifinalist (Market Microstructure), FMA 2025
 
 **Media Coverage:**
-- Columbia Law School Blue Sky Blog: https://clsbluesky.law.columbia.edu/2024/10/17/is-24-7-trading-better/
-- Comment to the SEC on 24X National Exchange LLC: https://www.sec.gov/comments/10-242/10242-524675-1505242.pdf
 - Markets Media: https://www.marketsmedia.com/is-24-7-trading-inevitable/
+- Columbia Law School Blue Sky Blog: https://clsbluesky.law.columbia.edu/2024/10/17/is-24-7-trading-better/
+- Traders Magazine: https://www.tradersmagazine.com/featured_articles/overnight-trading-gets-real-sifma-panel-maps-road-to-24-7-markets/
+- Kellogg Insight: https://insight.kellogg.northwestern.edu/article/day-trading-meet-all-night-trading
+- Pensions & Investments: https://www.pionline.com/institutional-investors/pension-funds/pi-overnight-trading-impact-pension-funds-october-2026/
+- National Business Daily: https://www.nbd.com.cn/articles/2026-12-05/4669625.html
+- 36Kr: https://eu.36kr.com/en/p/4101510887015680
+
+**Regulatory and Policy Engagement:**
+- SEC Comment Letter on Proposed 24X National Exchange: https://www.sec.gov/comments/10-242/10242-524675-1505242.pdf
+- SEC Notice of Amendment No. 2 to 24X's Registration Application: https://www.federalregister.gov/d/2024-25170
+- 24X Response Letter: https://www.sec.gov/comments/10-242/10242-536775-1538702.pdf
+- SEC Order Approving 24X National Exchange: https://www.federalregister.gov/documents/2024/12/06/2024-28551/in-the-matter-of-the-application-of-24x-national-exchange-llc-for-registration-as-a-national
+- Options Clearing Corporation: https://www.theocc.com/getcontentasset/a0af3374-e838-484e-a09e-969a8f34bee9/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/occ-considerations-continuous-trading-final.pdf
+- Korea Capital Market Institute: https://www.kcmi.re.kr/en/publications/pub_detail_view?cno=6647&syear=2025&zcd=002001017&zno=1878
+- World Federation of Exchanges: https://www.world-exchanges.org/our-work/articles/extending-exchange-trading-hours
+- SEC Consolidated Audit Trail Order: https://www.federalregister.gov/documents/2026/04/01/2026-06255/joint-industry-plan-order-approving-an-amendment-to-the-national-market-system-plan-governing-the
+- SEC Comment Letter on 24-Hour Trading in U.S. Equity Markets: https://www.sec.gov/comments/4-913/4913-1003439-3178888.pdf
+- FTSE Russell (LSEG): https://www.lseg.com/en/ftse-russell/research/wmr-intraday-spot-rate-benchmarks-intraday-liquidity-in-apac-currencies
+- FTSE Russell (LSEG), republished on Seeking Alpha: https://seekingalpha.com/article/4931675-wmr-intraday-spot-rate-benchmarks-intraday-liquidity-in-apac-currencies
 
 
 ### Should the Public be Concerned about Congressional Stock Trading?
@@ -101,6 +118,16 @@ We study whether trades made by members of Congress outperform by combining surv
 - SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5524863
 
 
+### Information in Fixed-Price Trading
+
+Fixed-price venues, such as dark pools, are commonly thought to hinder price discovery.
+
+**Authors:** Patrick Blonien, Thomas Ernst, Alexander Ober
+**Author links:** Thomas Ernst: https://terpconnect.umd.edu/~ternst/, Alexander Ober: https://www.alexander-ober.com/
+
+**Abstract:** Fixed-price venues, such as dark pools, are commonly thought to hinder price discovery. We show that fixed-price venues can produce information beyond what is contained in prices. In a dynamic model of strategic traders with heterogeneous information, cross-period price impact from a fixed-price session deters informed trading on signals at the fixed price, while inventory-based demand is not deterred. Aggregate quantities help to reveal inventories, which the market-clearing price does not fully separate from the fundamental. This information reduces adverse selection and improves price informativeness in subsequent price-clearing sessions. Anticipating the fixed-price session, traders delay trade, reducing liquidity, but improved inventory inference can outweigh this cost, increasing welfare when information is sufficiently asymmetric and the market is large.
+
+
 ## Contact
 
 - Email: pblonien@andrew.cmu.edu
@@ -110,7 +137,7 @@ We study whether trades made by members of Congress outperform by combining surv
 
 - Website: https://patrickblonien.com
 - Sitemap: https://patrickblonien.com/sitemap.xml
-- Last updated: 2026-01-08
+- Last updated: 2026-12-12
 
 ## Citations
 
@@ -124,5 +151,5 @@ purposes. Please cite appropriately when referencing any materials.
 
 ---
 
-Generated: 2026-01-08
+Generated: 2026-12-12
 Version: Full (detailed abstracts and extended information)

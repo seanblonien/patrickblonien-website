@@ -23,6 +23,9 @@ export function MediaModalContent({ media }: MediaModalContentProps) {
             >
               {item.label}
             </a>
+            {item.year && (
+              <p className='text-sm text-zinc-500 mt-0.5'>{item.year}</p>
+            )}
           </div>
         </li>
       ))}

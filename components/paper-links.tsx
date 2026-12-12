@@ -1,12 +1,13 @@
 'use client';
 
-import { Award as AwardIcon, Newspaper, Presentation as PresentationIcon } from 'lucide-react';
+import { Award as AwardIcon, Landmark, Newspaper, Presentation as PresentationIcon } from 'lucide-react';
 import type { ResearchPaper } from '@/data/types';
 import { IconLink } from './icon-link';
 
 type PaperLinksProps = {
   onAwardsClickAction: () => void;
   onMediaClickAction: () => void;
+  onPolicyClickAction: () => void;
   onPresentationsClickAction: () => void;
   paper: ResearchPaper;
 };
@@ -14,6 +15,7 @@ type PaperLinksProps = {
 export function PaperLinks({
   onAwardsClickAction,
   onMediaClickAction,
+  onPolicyClickAction,
   onPresentationsClickAction,
   paper,
 }: PaperLinksProps) {
@@ -21,7 +23,9 @@ export function PaperLinks({
   const hasPresentations = paper.presentations && paper.presentations.length > 0;
   const hasAwards = paper.awards && paper.awards.length > 0;
   const hasMedia = paper.media && paper.media.length > 0;
-  const shouldRenderSection = (hasLinks ?? hasPresentations ?? hasAwards) ?? hasMedia;
+  const hasPolicy = paper.policy && paper.policy.length > 0;
+  const shouldRenderSection = [hasLinks, hasPresentations, hasAwards, hasMedia, hasPolicy]
+    .some(Boolean);
 
   if (!shouldRenderSection) {
     return null;
@@ -46,6 +50,17 @@ export function PaperLinks({
         >
           <Newspaper aria-hidden='true' className='w-4 h-4' />
           <span>Media</span>
+        </button>
+      )}
+
+      {hasPolicy && (
+        <button
+          aria-label='View regulatory and policy engagement'
+          className='inline-flex items-center gap-1.5 px-3 py-1.5 text-sm text-zinc-700 bg-white border border-zinc-300 rounded-md hover:border-primary hover:text-primary hover:bg-zinc-50 focus-ring transition-all cursor-pointer'
+          onClick={onPolicyClickAction}
+        >
+          <Landmark aria-hidden='true' className='w-4 h-4' />
+          <span>Policy</span>
         </button>
       )}
 

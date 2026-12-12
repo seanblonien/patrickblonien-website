@@ -18,6 +18,7 @@ export function ResearchCardClient({ children, paper }: ResearchCardClientProps)
   const [isPresentationsModalOpen, setIsPresentationsModalOpen] = useState(false);
   const [isAwardsModalOpen, setIsAwardsModalOpen] = useState(false);
   const [isMediaModalOpen, setIsMediaModalOpen] = useState(false);
+  const [isPolicyModalOpen, setIsPolicyModalOpen] = useState(false);
 
   return (
     <>
@@ -32,6 +33,7 @@ export function ResearchCardClient({ children, paper }: ResearchCardClientProps)
               paper={paper}
               onAwardsClickAction={() => setIsAwardsModalOpen(true)}
               onMediaClickAction={() => setIsMediaModalOpen(true)}
+              onPolicyClickAction={() => setIsPolicyModalOpen(true)}
               onPresentationsClickAction={() => setIsPresentationsModalOpen(true)}
             />
           </div>
@@ -56,10 +58,18 @@ export function ResearchCardClient({ children, paper }: ResearchCardClientProps)
 
       <Modal
         isOpen={isMediaModalOpen}
-        title='Media'
+        title='Media and Research Coverage'
         onCloseAction={() => setIsMediaModalOpen(false)}
       >
         <MediaModalContent media={paper.media} />
+      </Modal>
+
+      <Modal
+        isOpen={isPolicyModalOpen}
+        title='Regulatory and Policy Engagement'
+        onCloseAction={() => setIsPolicyModalOpen(false)}
+      >
+        <MediaModalContent media={paper.policy} />
       </Modal>
     </>
   );

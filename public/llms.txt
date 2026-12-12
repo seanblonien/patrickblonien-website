@@ -4,14 +4,14 @@
 
 ## About
 
-My primary research interests lie in financial market design and the role of information in financial markets. I use dynamic models to evaluate the efficiency of different market structures and trading mechanisms. I am also interested in applying structural models to estimate the information content embedded in trades and recommendations. Prior to joining Carnegie Mellon University, I completed a Ph.D. in Finance at Rice University and hold a bachelor’s degree from Baylor University.
+My primary research interests lie in financial market design and the role of information in financial markets. I use dynamic models to evaluate the efficiency of different market structures and trading mechanisms. I am also interested in applying structural models to estimate the information content embedded in trades and recommendations. Prior to joining Carnegie Mellon University, I completed a Ph.D. in Finance at Rice University and hold a bachelor's degree from Baylor University.
 
 ## Links
 
 - SSRN: https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3595563
 - Google Scholar: https://scholar.google.com/citations?user=wy8eu34AAAAJ&hl=en&oi=ao
 - LinkedIn: https://www.linkedin.com/in/patrick-blonien-52b3b8b0/
-- CV: https://patrickblonien.com/Patrick%20Blonien%20CV%20June%202025.pdf
+- CV: https://patrickblonien.com/Patrick%20Blonien%20CV%20December%202026.pdf
 
 ## Affiliations
 
@@ -34,7 +34,6 @@ My primary research interests lie in financial market design and the role of inf
 ### The Quality of Advice in Shareholder Voting
 
 **Authors:** Patrick Blonien, Alan Crane, Kevin Crotty, David De Angelis
-**Tags:** Revise & Resubmit at The Review of Financial Studies
 
 **Links:**
 - SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3945818
@@ -56,9 +55,26 @@ My primary research interests lie in financial market design and the role of inf
 - SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4942934
 
 **Media Coverage:**
-- Columbia Law School Blue Sky Blog: https://clsbluesky.law.columbia.edu/2024/10/17/is-24-7-trading-better/
-- Comment to the SEC on 24X National Exchange LLC: https://www.sec.gov/comments/10-242/10242-524675-1505242.pdf
 - Markets Media: https://www.marketsmedia.com/is-24-7-trading-inevitable/
+- Columbia Law School Blue Sky Blog: https://clsbluesky.law.columbia.edu/2024/10/17/is-24-7-trading-better/
+- Traders Magazine: https://www.tradersmagazine.com/featured_articles/overnight-trading-gets-real-sifma-panel-maps-road-to-24-7-markets/
+- Kellogg Insight: https://insight.kellogg.northwestern.edu/article/day-trading-meet-all-night-trading
+- Pensions & Investments: https://www.pionline.com/institutional-investors/pension-funds/pi-overnight-trading-impact-pension-funds-october-2026/
+- National Business Daily: https://www.nbd.com.cn/articles/2026-12-05/4669625.html
+- 36Kr: https://eu.36kr.com/en/p/4101510887015680
+
+**Regulatory and Policy Engagement:**
+- SEC Comment Letter on Proposed 24X National Exchange: https://www.sec.gov/comments/10-242/10242-524675-1505242.pdf
+- SEC Notice of Amendment No. 2 to 24X's Registration Application: https://www.federalregister.gov/d/2024-25170
+- 24X Response Letter: https://www.sec.gov/comments/10-242/10242-536775-1538702.pdf
+- SEC Order Approving 24X National Exchange: https://www.federalregister.gov/documents/2024/12/06/2024-28551/in-the-matter-of-the-application-of-24x-national-exchange-llc-for-registration-as-a-national
+- Options Clearing Corporation: https://www.theocc.com/getcontentasset/a0af3374-e838-484e-a09e-969a8f34bee9/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/occ-considerations-continuous-trading-final.pdf
+- Korea Capital Market Institute: https://www.kcmi.re.kr/en/publications/pub_detail_view?cno=6647&syear=2025&zcd=002001017&zno=1878
+- World Federation of Exchanges: https://www.world-exchanges.org/our-work/articles/extending-exchange-trading-hours
+- SEC Consolidated Audit Trail Order: https://www.federalregister.gov/documents/2026/04/01/2026-06255/joint-industry-plan-order-approving-an-amendment-to-the-national-market-system-plan-governing-the
+- SEC Comment Letter on 24-Hour Trading in U.S. Equity Markets: https://www.sec.gov/comments/4-913/4913-1003439-3178888.pdf
+- FTSE Russell (LSEG): https://www.lseg.com/en/ftse-russell/research/wmr-intraday-spot-rate-benchmarks-intraday-liquidity-in-apac-currencies
+- FTSE Russell (LSEG), republished on Seeking Alpha: https://seekingalpha.com/article/4931675-wmr-intraday-spot-rate-benchmarks-intraday-liquidity-in-apac-currencies
 
 
 ### Should the Public be Concerned about Congressional Stock Trading?
@@ -67,6 +83,11 @@ My primary research interests lie in financial market design and the role of inf
 
 **Links:**
 - SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5524863
+
+
+### Information in Fixed-Price Trading
+
+**Authors:** Patrick Blonien, Thomas Ernst, Alexander Ober
 
 
 ## Contact
@@ -78,7 +99,7 @@ My primary research interests lie in financial market design and the role of inf
 
 - Website: https://patrickblonien.com
 - Sitemap: https://patrickblonien.com/sitemap.xml
-- Last updated: 2026-01-08
+- Last updated: 2026-12-12
 
 ## Citations
 
@@ -87,5 +108,5 @@ sources. Full citation information is available on each paper's SSRN page.
 
 ---
 
-Generated: 2026-01-08
+Generated: 2026-12-12
 Version: Concise (see llms-full.txt for complete details)

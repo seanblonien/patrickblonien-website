@@ -23,7 +23,7 @@ export type PaperType = 'Working Papers' | 'Publications';
 export type Presentation = {
   date?: string;
   isPresentedByCoauthor?: true;
-  location: string;
+  location?: string;
   venue: string;
 };
 
@@ -35,6 +35,7 @@ export type Award = {
 export type MediaLink = {
   label: string;
   url: UrlType;
+  year?: string;
 };
 
 export type PatrickAuthor = {
@@ -66,6 +67,7 @@ export type ResearchPaper = {
   links?: ResearchLink[];
   media?: MediaLink[];
   paperType: PaperType;
+  policy?: MediaLink[];
   presentations?: Presentation[];
   tags?: string[];
   title: string;

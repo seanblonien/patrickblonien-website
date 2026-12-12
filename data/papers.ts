@@ -1,6 +1,7 @@
 import adviceInShareholderVotingImg from '@/public/advice_in_shareholder_voting.webp';
 import congressionalStockTradingImg from '@/public/congressional_stock_trading.webp';
 import detectingTransformedTradeImg from '@/public/detecting_transformed_trade.webp';
+import fixedPriceTradingImg from '@/public/information_in_fixed_price_trading.webp';
 import is247TradingBetterImg from '@/public/is_24-7_trading_better.webp';
 import sizeDiscoveryImg from '@/public/size_discovery.webp';
 import type { ResearchPaper } from './types';
@@ -16,6 +17,7 @@ import type { ResearchPaper } from './types';
  * 5. Authors should be in order of appearance on the paper
  * 6. paperType must be either "Working Papers" or "Publications"
  * 7. Links can include: paper, slides, bibtex, presentation, media, code, data, external
+ *    Media coverage goes in `media` and regulatory or policy citations in `policy`
  * 8. For imageUrl, import the image at the top of this file and reference it directly
  *
  * Example:
@@ -107,6 +109,10 @@ export const papers: ResearchPaper[] = [
         venue: 'Rice University',
         location: 'Houston, TX',
       },
+      {
+        venue: 'Rice Breakfast Club',
+        location: 'Houston, TX',
+      },
     ],
     awards: [
       {
@@ -116,7 +122,7 @@ export const papers: ResearchPaper[] = [
         title: 'Finance Theory Group Summer School Best Paper Award (ex aequo) 2023',
       },
       {
-        title: 'Runner-up of the Finance Theory Group (FTG) 2024 Best Paper Award',
+        title: 'Runner-up for Finance Theory Group Best Paper Award on the Job Market 2024',
       },
     ],
   },
@@ -141,7 +147,6 @@ export const papers: ResearchPaper[] = [
         url: 'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3945818',
       },
     ],
-    tags: ['Revise & Resubmit at The Review of Financial Studies'],
     presentations: [
       {
         venue: 'Securities and Exchange Commission (DERA)',
@@ -154,7 +159,7 @@ export const papers: ResearchPaper[] = [
         isPresentedByCoauthor: true,
       },
       {
-        venue: 'Financial Managament Association (2021)',
+        venue: 'Financial Management Association (2021)',
         location: 'Denver, CO',
       },
       {
@@ -163,10 +168,9 @@ export const papers: ResearchPaper[] = [
         isPresentedByCoauthor: true,
       },
       {
-        venue: 'Rice University',
+        venue: 'Rice Breakfast Club',
         location: 'Houston, TX',
       },
-
     ],
   },
   {
@@ -195,7 +199,7 @@ export const papers: ResearchPaper[] = [
         location: 'Chicago, IL',
       },
       {
-        venue: '5th Conference on Financial Economics and Accounting',
+        venue: '35th Conference on Financial Economics and Accounting',
         location: 'East Lansing, MI',
         isPresentedByCoauthor: true,
       },
@@ -269,19 +273,103 @@ export const papers: ResearchPaper[] = [
     ],
     media: [
       {
-        label: 'Columbia Law School Blue Sky Blog',
-        url: 'https://clsbluesky.law.columbia.edu/2024/10/17/is-24-7-trading-better/',
-      },
-      {
-        label: 'Comment to the SEC on 24X National Exchange LLC',
-        url: 'https://www.sec.gov/comments/10-242/10242-524675-1505242.pdf',
-      },
-      {
         label: 'Markets Media',
         url: 'https://www.marketsmedia.com/is-24-7-trading-inevitable/',
+        year: '2024',
+      },
+      {
+        label: 'Columbia Law School Blue Sky Blog',
+        url: 'https://clsbluesky.law.columbia.edu/2024/10/17/is-24-7-trading-better/',
+        year: '2024',
+      },
+      {
+        label: 'Traders Magazine',
+        url: 'https://www.tradersmagazine.com/featured_articles/overnight-trading-gets-real-sifma-panel-maps-road-to-24-7-markets/',
+        year: '2026',
+      },
+      {
+        label: 'Kellogg Insight',
+        url: 'https://insight.kellogg.northwestern.edu/article/day-trading-meet-all-night-trading',
+        year: '2026',
+      },
+      {
+        label: 'Pensions & Investments',
+        url: 'https://www.pionline.com/institutional-investors/pension-funds/pi-overnight-trading-impact-pension-funds-october-2026/',
+        year: '2026',
+      },
+      {
+        label: 'National Business Daily',
+        url: 'https://www.nbd.com.cn/articles/2026-12-05/4669625.html',
+        year: '2026',
+      },
+      {
+        label: '36Kr',
+        url: 'https://eu.36kr.com/en/p/4101510887015680',
+        year: '2026',
+      },
+    ],
+    policy: [
+      {
+        label: 'SEC Comment Letter on Proposed 24X National Exchange',
+        url: 'https://www.sec.gov/comments/10-242/10242-524675-1505242.pdf',
+        year: '2024',
+      },
+      {
+        label: 'SEC Notice of Amendment No. 2 to 24X\'s Registration Application',
+        url: 'https://www.federalregister.gov/d/2024-25170',
+        year: '2024',
+      },
+      {
+        label: '24X Response Letter',
+        url: 'https://www.sec.gov/comments/10-242/10242-536775-1538702.pdf',
+        year: '2024',
+      },
+      {
+        label: 'SEC Order Approving 24X National Exchange',
+        url: 'https://www.federalregister.gov/documents/2024/12/06/2024-28551/in-the-matter-of-the-application-of-24x-national-exchange-llc-for-registration-as-a-national',
+        year: '2024',
+      },
+      {
+        label: 'Options Clearing Corporation',
+        url: 'https://www.theocc.com/getcontentasset/a0af3374-e838-484e-a09e-969a8f34bee9/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/occ-considerations-continuous-trading-final.pdf',
+        year: '2025',
+      },
+      {
+        label: 'Korea Capital Market Institute',
+        url: 'https://www.kcmi.re.kr/en/publications/pub_detail_view?cno=6647&syear=2025&zcd=002001017&zno=1878',
+        year: '2025',
+      },
+      {
+        label: 'World Federation of Exchanges',
+        url: 'https://www.world-exchanges.org/our-work/articles/extending-exchange-trading-hours',
+        year: '2026',
+      },
+      {
+        label: 'SEC Consolidated Audit Trail Order',
+        url: 'https://www.federalregister.gov/documents/2026/04/01/2026-06255/joint-industry-plan-order-approving-an-amendment-to-the-national-market-system-plan-governing-the',
+        year: '2026',
+      },
+      {
+        label: 'SEC Comment Letter on 24-Hour Trading in U.S. Equity Markets',
+        url: 'https://www.sec.gov/comments/4-913/4913-1003439-3178888.pdf',
+        year: '2026',
+      },
+      {
+        label: 'FTSE Russell (LSEG)',
+        url: 'https://www.lseg.com/en/ftse-russell/research/wmr-intraday-spot-rate-benchmarks-intraday-liquidity-in-apac-currencies',
+        year: '2026',
+      },
+      {
+        label: 'FTSE Russell (LSEG), republished on Seeking Alpha',
+        url: 'https://seekingalpha.com/article/4931675-wmr-intraday-spot-rate-benchmarks-intraday-liquidity-in-apac-currencies',
+        year: '2026',
       },
     ],
     presentations: [
+      {
+        venue: 'Western Finance Association',
+        location: 'Denver, CO',
+      },
       {
         venue: 'Finance Down Under Conference',
         location: 'Melbourne, AU',
@@ -301,38 +389,37 @@ export const papers: ResearchPaper[] = [
       },
       {
         venue: 'Northern Finance Association',
-        location: 'Calgary, ON',
+        location: 'Calgary, AB',
         isPresentedByCoauthor: true,
       },
       {
         venue: 'Financial Management Association',
-        location: 'Chicago, IL',
+        location: 'Vancouver, BC',
         isPresentedByCoauthor: true,
       },
       {
         venue: 'Finance Theory Group Summer School',
         location: 'New York, NY',
-
       },
       {
         venue: 'World Federation of Exchanges Webinar',
         location: 'Virtual',
-
       },
       {
         venue: 'Carnegie Mellon University',
         location: 'Pittsburgh, PA',
-
       },
       {
         venue: 'Rice University',
         location: 'Houston, TX',
-
       },
     ],
     awards: [
       {
-        title: 'FMA Annual Meeting Best Paper Award Semifinalist, FMA 2024',
+        title: 'WRDS-TME Best Paper Prize, The Microstructure Exchange 2026',
+      },
+      {
+        title: 'FMA Annual Meeting Best Paper Award Semifinalist (Market Microstructure), FMA 2025',
       },
     ],
   },
@@ -358,8 +445,21 @@ export const papers: ResearchPaper[] = [
     ],
     presentations: [
       {
+        venue: 'New Zealand Finance Meeting',
+        location: 'Auckland, NZ',
+      },
+      {
+        venue: 'University of Iowa',
+        location: 'Iowa City, IA',
+        isPresentedByCoauthor: true,
+      },
+      {
+        venue: 'CMU-Pitt-Penn State Conference',
+      },
+      {
         venue: 'Midwest Finance Association',
         location: 'Chicago, IL',
+        isPresentedByCoauthor: true,
       },
       {
         venue: 'Georgetown Politics in Finance Conference',
@@ -374,6 +474,26 @@ export const papers: ResearchPaper[] = [
         venue: 'The University of Arizona',
         location: 'Tucson, AZ',
         isPresentedByCoauthor: true,
+      },
+    ],
+  },
+  {
+    id: 'information-in-fixed-price-trading',
+    title: 'Information in Fixed-Price Trading',
+    authors: [
+      { name: 'Patrick Blonien', isPatrick: true },
+      { name: 'Thomas Ernst', url: 'https://terpconnect.umd.edu/~ternst/' },
+      { name: 'Alexander Ober', url: 'https://www.alexander-ober.com/' },
+    ],
+    paperType: 'Working Papers',
+    abstract:
+      'Fixed-price venues, such as dark pools, are commonly thought to hinder price discovery. We show that fixed-price venues can produce information beyond what is contained in prices. In a dynamic model of strategic traders with heterogeneous information, cross-period price impact from a fixed-price session deters informed trading on signals at the fixed price, while inventory-based demand is not deterred. Aggregate quantities help to reveal inventories, which the market-clearing price does not fully separate from the fundamental. This information reduces adverse selection and improves price informativeness in subsequent price-clearing sessions. Anticipating the fixed-price session, traders delay trade, reducing liquidity, but improved inventory inference can outweigh this cost, increasing welfare when information is sufficiently asymmetric and the market is large.',
+    imageUrl: fixedPriceTradingImg,
+    imageDimensions: { width: 320, height: 107 },
+    presentations: [
+      {
+        venue: 'Stern Microstructure Conference',
+        location: 'New York, NY',
       },
     ],
   },

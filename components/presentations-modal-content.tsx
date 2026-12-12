@@ -31,9 +31,11 @@ export function PresentationsModalContent({ presentations }: PresentationsModalC
                 )
               : null}
           </h3>
-          <p className='text-base text-zinc-600 mb-0.5'>
-            {presentation.location}
-          </p>
+          {presentation.location && (
+            <p className='text-base text-zinc-600 mb-0.5'>
+              {presentation.location}
+            </p>
+          )}
           <p className='text-sm text-zinc-500'>{presentation.date}</p>
         </div>
       ))}

@@ -193,6 +193,15 @@ Object.entries(papersByType).forEach(([paperType, typePapers]) => {
       });
       content += '\n';
     }
+
+    // Regulatory and policy engagement
+    if (paper.policy && paper.policy.length > 0) {
+      content += '**Regulatory and Policy Engagement:**\n';
+      paper.policy.forEach((policyItem) => {
+        content += `- ${policyItem.label}: ${policyItem.url}\n`;
+      });
+      content += '\n';
+    }
   });
 });
 
